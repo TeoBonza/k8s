@@ -59,13 +59,16 @@ kubectl logs deployment/api-gateway
 - **Scale Frontend (e.g., to 3 replicas)**
 
 kubectl scale deployment frontend --replicas=3
+
 kubectl get pods
 
 
 - **Clean up resources**
 
 kubectl delete -f api-gateway.yaml
+
 kubectl delete -f echo-api.yaml
+
 kubectl delete -f frontend.yaml
 
 
