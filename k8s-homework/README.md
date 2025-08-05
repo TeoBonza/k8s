@@ -51,7 +51,9 @@ kubectl get svc api-gateway
 - **View pod logs**
 
 kubectl logs deployment/frontend
+
 kubectl logs deployment/echo-api
+
 kubectl logs deployment/api-gateway
 
 - **Scale Frontend (e.g., to 3 replicas)**
